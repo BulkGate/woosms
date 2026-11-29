@@ -1,7 +1,7 @@
 === BulkGate SMS Plugin for WooCommerce ===
 Tags: sms, sms notifications, order notification, customer notification
 Requires at least: 5.7
-Tested up to: 7.0
+Tested up to: 7.2
 Stable tag: trunk
 Requires PHP: 7.4
 License: GPLv3
